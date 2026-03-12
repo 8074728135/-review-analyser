@@ -1,0 +1,7 @@
+streamlit
+pandas
+textblob
+plotly
+scikit-learn
+wordcloud
+matplotlib
